@@ -1,0 +1,88 @@
+[Event "rated correspondence game"]
+[Site "https://lichess.org/2e4xr9xv"]
+[Date "2026.05.14"]
+[Round "-"]
+[White "Jessip"]
+[Black "medisynergi"]
+[Result "1-0"]
+[GameId "2e4xr9xv"]
+[UTCDate "2026.05.14"]
+[UTCTime "05:39:18"]
+[WhiteElo "1976"]
+[BlackElo "1500"]
+[WhiteRatingDiff "+2"]
+[BlackRatingDiff "-58"]
+[Variant "Standard"]
+[TimeControl "7 days per move"]
+[ECO "C34"]
+[Opening "King's Gambit Accepted: Fischer Defense"]
+[Termination "Normal"]
+
+1. e4 e5 2. f4 exf4 3. Nf3 d6 4. Bc4 Nf6 5. Nc3 Be7 6. O-O O-O 7. d4 Bg4 8. Qd3 Bxf3 9. Rxf3 g5 10. e5 dxe5 11. dxe5 Qxd3 12. Rxd3 Ng4 13. e6 Bc5+ 14. Kf1 Nxh2+ 15. Ke2 Re8 16. Ne4 Rxe6 17. Bxe6 Be7 18. Bb3 Nc6 19. Bd2 Kf8 20. Rh1 Ng4 21. Rxh7 1-0
+
+
+[Event "casual correspondence game"]
+[Site "https://lichess.org/fQAEgRmB"]
+[Date "2026.04.17"]
+[Round "-"]
+[White "medisynergi"]
+[Black "lichess AI level 8"]
+[Result "0-1"]
+[GameId "fQAEgRmB"]
+[UTCDate "2026.04.17"]
+[UTCTime "09:33:34"]
+[WhiteElo "1500"]
+[BlackElo "?"]
+[Variant "Standard"]
+[TimeControl "-"]
+[ECO "A46"]
+[Opening "Indian Defense: Wade-Tartakower Defense"]
+[Termination "Normal"]
+
+1. Nf3 Nf6 2. d4 d6 3. g3 Nbd7 4. Bg2 e5 5. dxe5 dxe5 6. O-O Bc5 7. b3 e4 8. Nfd2 e3 9. fxe3 Qe7 10. Nf3 Ng4 11. Nd4 Nxe3 12. Bxe3 Qxe3+ 13. Kh1 Qxd4 14. c3 Qxd1 15. Rxd1 h5 16. Nd2 h4 17. Nf3 hxg3 18. Nd4 Rxh2+ 19. Kg1 Ne5 20. b4 Bb6 21. a4 a5 22. Kf1 axb4 23. a5 Bxd4 24. cxd4 Nc4 25. Rd3 b3 26. Rxg3 b2 27. Rb1 Nd2+ 28. Kf2 Nxb1 29. Rxg7 Nc3 30. Rg8+ Ke7 31. Ke3 b1=Q 32. Bxb7 Rxe2+ 33. Kf3 Qf1+ 34. Kg3 Qf2# 0-1
+
+
+[Event "casual correspondence game"]
+[Site "https://lichess.org/fdoTBpTo"]
+[Date "2022.09.28"]
+[Round "-"]
+[White "medisynergi"]
+[Black "lichess AI level 8"]
+[Result "0-1"]
+[GameId "fdoTBpTo"]
+[UTCDate "2022.09.28"]
+[UTCTime "18:23:58"]
+[WhiteElo "1500"]
+[BlackElo "?"]
+[Variant "Standard"]
+[TimeControl "-"]
+[ECO "A05"]
+[Opening "Zukertort Opening"]
+[Termination "Normal"]
+
+1. Nf3 Nf6 2. g3 b6 3. Bg2 Bb7 4. O-O g6 5. d4 Bg7 6. c3 c5 7. b3 O-O 8. Bb2 e6 9. Nbd2 Qe7 10. Re1 d5 11. Ne5 Rd8 12. Qc2 Nbd7 13. Rad1 Nxe5 14. dxe5 Ng4 15. Nf3 Nxe5 16. Nxe5 Bxe5 17. c4 d4 18. Bxb7 Qxb7 19. Qd3 Bg7 20. f4 a6 21. Qf3 Qxf3 22. exf3 b5 23. Ba1 b4 24. Rd3 a5 25. Red1 a4 26. Kg2 a3 27. g4 Bf8 28. f5 exf5 29. gxf5 Re8 30. Kf2 Bd6 31. h3 gxf5 32. Rg1+ Kf8 33. Rg5 Re7 34. Rh5 Rae8 35. Rxh7 Re2+ 36. Kf1 Re1+ 37. Kf2 R8e2# 0-1
+
+
+[Event "casual correspondence game"]
+[Site "https://lichess.org/u7qBUVfv"]
+[Date "2022.05.15"]
+[Round "-"]
+[White "medisynergi"]
+[Black "lichess AI level 8"]
+[Result "0-1"]
+[GameId "u7qBUVfv"]
+[UTCDate "2022.05.15"]
+[UTCTime "20:28:02"]
+[WhiteElo "1500"]
+[BlackElo "?"]
+[Variant "From Position"]
+[TimeControl "-"]
+[ECO "?"]
+[Opening "?"]
+[Termination "Normal"]
+[FEN "q4rk1/pb1npp1p/5npb/3p4/1P6/1Q2N1P1/PB2PPBP/2R1N1K1 w - - 0 18"]
+[SetUp "1"]
+
+18. Qc3 e5 19. Qc7 Rc8 20. Qd6 Bf8 0-1
+
+
